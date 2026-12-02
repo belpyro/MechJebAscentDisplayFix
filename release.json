@@ -1,0 +1,34 @@
+{
+  "identifier": "MechJebAscentDisplayFix",
+  "name": "MechJeb Ascent Display Fix",
+  "version": "1.0.0",
+  "author": "belpyro",
+  "license": "MIT",
+  "ksp_version": "1.12.5",
+  "abstract": "Wrap MechJeb PSG phase labels and display remaining delta-v.",
+  "description": "Wrap MechJeb PSG phase labels and display remaining delta-v. Tested with KSP 1.12.5. Requires MechJeb2-dev 2.16.0.0-2128 from the optional MechJeb2-dev CKAN repository (https://ksp.sarbian.com/ckan/MechJeb2-ci.tar.gz); the current stable MechJeb release is not supported.",
+  "tags": [
+    "plugin",
+    "information"
+  ],
+  "plugins": [
+    "MechJebAscentDisplayFix.dll"
+  ],
+  "resources": [
+    "MechJebAscentDisplayFix.version"
+  ],
+  "documents": [
+    "README.md",
+    "LICENSE"
+  ],
+  "depends": [
+    {
+      "name": "Harmony2",
+      "min_version": "2.2.1.0"
+    },
+    {
+      "name": "MechJeb2-dev",
+      "version": "2.16.0.0-2128"
+    }
+  ]
+}

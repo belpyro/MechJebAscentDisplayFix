@@ -1,0 +1,15 @@
+{
+  "NAME": "MechJeb Ascent Display Fix",
+  "URL": "https://github.com/belpyro/MechJebAscentDisplayFix/releases/latest/download/MechJebAscentDisplayFix.version",
+  "DOWNLOAD": "https://github.com/belpyro/MechJebAscentDisplayFix/releases/latest",
+  "VERSION": {
+    "MAJOR": 1,
+    "MINOR": 0,
+    "PATCH": 0
+  },
+  "KSP_VERSION": {
+    "MAJOR": 1,
+    "MINOR": 12,
+    "PATCH": 5
+  }
+}
